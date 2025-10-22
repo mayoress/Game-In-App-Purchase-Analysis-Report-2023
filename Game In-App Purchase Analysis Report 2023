@@ -1,0 +1,92 @@
+Game In-App Purchase Analysis Report 2023
+
+Introduction
+Mobile gaming continues to dominate the entertainment landscape, with in-app purchases serving as a key driver of revenue. This analysis explores user behavior, payment trends, and gaming preferences from 3,024 participants in 2023.
+
+Story of Data
+The dataset captures user activity across different countries, devices, and payment methods. It focuses on how gamers spend, which platforms they prefer, and what factors influence their session counts.
+
+Data Splitting and Preprocessing
+Data was categorized by:
+
+Category 1: Independent Variables
+
+Age
+Gender
+Country
+Device
+Game genre
+Category 2:
+Dependent Variables.
+Session count
+Average session count
+In app purchase Amount
+First purchase After Install
+Payment method
+Last Purchase date
+
+Duplicates and missing data were handled before moving to analysis to ensure accuracy.
+
+Pre-Analysis
+1 Personalize gameplay: Target high-engagement age groups with challenges or rewards to maintain activity.
+2 Device optimization: If users play longer sessions, design features tailored to desktop experiences.
+3 Genre-based campaigns: Promote popular game genres more heavily to attract similar players.
+4 Localized payment methods: If mobile money dominates in Nigeria but PayPal in the US, tailor checkout options accordingly.
+5 Early purchase incentives: Offer discounts or bonuses within the first 7 days to boost conversion from free → paying users.
+6 Reward loyalty: Identify users with frequent sessions and give them loyalty rewards before they churn.
+7 Purchase gap monitoring: Track the time between purchases and re-engage users with personalized offers when activity declines.
+8 Genre-specific retention: If puzzle players churn faster, introduce progressive levels or leaderboard features.
+
+In-Analysis
+1 Male users dominate (60%), followed by Female (36%).
+    A very small percentage is N/A or Other (4%).
+2 Simulation (2254) and Sandbox (2225) games have the highest session counts. Sports, Puzzle, and Card games also rank high.
+   Action RPG (1894) has the lowest among the top 10.
+3 India leads (2424) by a significant margin.
+   Other high-engagement countries include Saudi Arabia, Netherlands, Australia, Mexico, Switzerland, UK, Italy, Germany, Canada.
+4 iOS (57.47%) dominates in payment usage.
+    Android (40.54%) is also significant.
+    N/A (2%) is negligible.
+5 Android has higher Session Counts (17,560) and Session Length (34,577).
+    iOS shows lower sessions (\~12,291) and shorter session length (24,961).
+ 6 Suggests Android users engage more overall, but iOS users spend more (based on payment data).
+8  India is the strongest market (highest engagement + spending).
+Simulation & Sandbox genres are top drivers of engagement, meaning strategy/creativity-heavy games keep users hooked.
+9 Gender imbalance shows that male users dominate the platform, though females still represent a strong minority (36%).
+
+User demographics (gender & country)
+Device usage & session distribution
+Spending segment behavior
+Preferred payment methods
+Post-Analysis and Insights
+Top 5 countries for in-app purchases: India, Afghanistan, Bangladesh, Canada, and South Korea.
+Top 5 session count countries: India leads with 2,424 sessions.
+Spending Segments: “Whales” accounted for the highest spend (175k+).
+Device Usage: Android users dominated sessions.
+Preferred Payment: Debit cards and PayPal topped the list.
+Gender Distribution: 59.85% male, 36.31% female.
+Data Visualizations & Charts
+The dashboard (shown above) highlights spending segments, device session counts, payment preferences, and top-performing countries.
+
+Recommendations and Observations
+1 Consider targeted re-engagement campaigns (notifications, in-game events, rewards).
+2 Android users: Focus on increasing monetization (offer affordable microtransactions, localized pricing).
+3 iOS users: Already strong in spending, so introduce premium features or exclusive content.
+4 Since females represent over one-third of users, design gender-inclusive content and marketing to strengthen this base.
+5 India & Saudi Arabia should be top priority markets (local promotions, partnerships, localized languages, culturally relevant events).
+6 but smaller markets (e.g., Netherlands, Switzerland, Mexico) could be grown with targeted marketing campaigns.
+7 Invest in Simulation & Sandbox development, as They show the highest engagement.
+8 Explore ways to monetize Casual, Puzzle, and Card games, since they also have strong engagement
+
+Game developers should prioritize Android optimization and seamless debit card payment flow.
+Targeting whales through exclusive offers could increase retention.
+Regional campaigns in India and South Asia could drive higher engagement.
+Conclusion
+The 2023 Game In-App Purchase Analysis reveals that spending behavior is driven by accessibility, device choice, and ease of payment. As digital gaming grows, understanding user preferences will be key to sustaining revenue and engagement.
+
+References & Appendices
+Data Set: Game In-App Purchase Analysis Report 2023
+
+Source: Kaggle [CSV Format]
+Institution: Vephla University
+Tools Used: Excel [Analysis, Dashboard, Pivot Table and Charts].
